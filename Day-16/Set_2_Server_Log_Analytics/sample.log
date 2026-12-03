@@ -1,0 +1,20 @@
+2026-12-01 09:00:10|ERROR|API|450|Payment request failed
+2026-12-01 09:05:20|INFO|AUTH|120|User login successful
+2026-12-01 09:10:15|ERROR|DATABASE|820|Connection timeout
+2026-12-01 09:15:30|WARNING|API|300|High response time
+2026-12-01 10:00:10|ERROR|API|650|Invalid request
+2026-12-01 10:05:20|ERROR|AUTH|500|Token validation failed
+MALFORMED LOG ENTRY
+2026-12-01 10:15:30|INFO|DATABASE|200|Query completed
+2026-12-01 10:20:45|ERROR|DATABASE|900|Database unavailable
+2026-12-01 11:00:10|INFO|API|150|Request completed
+2026-12-01 11:05:20|ERROR|AUTH|700|Authentication failed
+2026-12-01 11:10:30|ERROR|API|550|Service unavailable
+2026-12-01 11:15:40|WARNING|DATABASE|400|Slow query
+2026-12-01 12:00:10|ERROR|DATABASE|1000|Query execution failed
+2026-12-01 12:05:20|INFO|AUTH|100|Session created
+2026-12-01 12:10:30|ERROR|API|750|Gateway timeout
+2026-12-01 12:15:40|ERROR|AUTH|600|Access denied
+INVALID|ERROR|API|not-a-number|Invalid response time
+2026-12-01 13:00:10|INFO|DATABASE|180|Database healthy
+2026-12-01 13:05:20|ERROR|API|850|Internal server error

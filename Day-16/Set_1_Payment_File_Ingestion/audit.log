@@ -1,0 +1,26 @@
+
+--- Ingestion started: 2026-12-03 17:24:10.148114 ---
+Line 12: Invalid amount for PAY011: -500.0
+Line 27: Invalid amount for PAY026: invalid
+Line 42: Payment mode cannot be empty
+Line 57: Invalid payment status: 
+Line 72: Invalid amount for PAY071: 0.0
+Line 87: Payment PAY086 was not successful
+Line 102: Invalid amount for PAY101: abc
+Line 117: Unsupported payment mode: UNKNOWN
+Line 132: Invalid amount for PAY131: 
+Line 147: Invalid amount for PAY146: -250.0
+--- Ingestion finished: 2026-12-03 17:24:10.148114 ---
+
+--- Ingestion started: 2026-12-03 17:24:13.113671 ---
+Line 12: Invalid amount for PAY011: -500.0
+Line 27: Invalid amount for PAY026: invalid
+Line 42: Payment mode cannot be empty
+Line 57: Invalid payment status: 
+Line 72: Invalid amount for PAY071: 0.0
+Line 87: Payment PAY086 was not successful
+Line 102: Invalid amount for PAY101: abc
+Line 117: Unsupported payment mode: UNKNOWN
+Line 132: Invalid amount for PAY131: 
+Line 147: Invalid amount for PAY146: -250.0
+--- Ingestion finished: 2026-12-03 17:24:13.116681 ---

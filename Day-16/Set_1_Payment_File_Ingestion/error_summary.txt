@@ -1,0 +1,15 @@
+PAYMENT INGESTION ERROR SUMMARY
+===================================
+
+Failures by error type:
+InvalidAmountError: 6
+ValueError: 3
+ReconciliationError: 1
+
+Total failures: 10
+
+Successful payment totals by mode:
+CARD: Rs.125,000.00
+NETBANKING: Rs.123,250.00
+UPI: Rs.123,000.00
+WALLET: Rs.125,625.00

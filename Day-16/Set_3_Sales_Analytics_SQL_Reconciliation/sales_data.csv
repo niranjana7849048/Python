@@ -1,0 +1,13 @@
+order_id,customer_id,customer_name,region,city,order_date,category,quantity,unit_price
+O100,C001,Asha,South,Chennai,2026-01-05,Electronics,1,1000
+O100,C001,Asha,South,Chennai,2026-01-05,Books,2,200
+O101,C002,Ravi,South,Bengaluru,2026-01-15,Electronics,1,1500
+O102,C001,Asha,South,Chennai,2026-02-02,Grocery,5,100
+O103,C003,Meena,West,Mumbai,2026-02-10,Books,3,200
+O104,C004,Kiran,West,Pune,2026-02-18,Electronics,1,2000
+O105,C002,Ravi,South,Bengaluru,2026-03-03,Grocery,2,150
+O106,C005,John,North,Delhi,2026-03-12,Books,1,500
+O107,C001,Asha,South,Chennai,2026-03-20,Electronics,1,500
+O108,C006,Sara,North,Delhi,2026-03-25,Grocery,4,100
+O109,C004,Kiran,West,Pune,2026-03-28,Books,2,
+O110,C002,Ravi,South,Bengaluru,2026-04-01,Electronics,1,1000
